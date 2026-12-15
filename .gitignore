@@ -1,0 +1,33 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Dataset files
+data/
+
+# Trained machine learning models
+models/
+
+# Generated outputs and results
+outputs/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Logs and temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# VS Code workspace settings
+.vscode/
